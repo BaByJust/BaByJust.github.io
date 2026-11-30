@@ -1,3 +1,3 @@
-# BaByJust.io
+# Thanayos Boontha
 
 Hello
