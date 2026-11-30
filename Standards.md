@@ -45,6 +45,7 @@
     - Engineering Process Standard: วิเคราะห์ความต้องการ → ออกแบบระบบ → พัฒนาโปรแกรม → ทดสอบ → บำรุงรักษา
     - Testing Methodology Standard: กำหนดวิธีทดสอบ → เตรียมอุปกรณ์ → ทดสอบประสิทธิภาพ → วิเคราะห์ผล → รายงานผล
 
+
 # แหล่งอ้างอิง
 
   - [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
