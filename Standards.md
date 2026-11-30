@@ -37,4 +37,16 @@
           ตัวอย่างของมาตรฐานวิธีการทดสอบ ได้แก่ ชุดมาตรฐาน ISO/IEC 19795 ซึ่งเกี่ยวข้องกับ การทดสอบและการรายงานผลประสิทธิภาพของระบบไบโอเมตริกซ์ (Biometric Performance Testing and Reporting)
 
 # ตัวอย่างในชีวิตจริง
-  ![Profile](Standards.jpg)
+  ![Img](Standards.png)
+
+- ขั้นตอนของแต่ละหัวข้อจะเป็นดังนี้
+    1. Product Standard: ตรวจสอบมาตรฐานสินค้า → ทดสอบความปลอดภัย → ตรวจสอบคุณภาพ → รับรองมาตรฐาน
+    2. Management Process Standard: กำหนดนโยบาย → จัดการข้อมูล → กำหนดสิทธิ์เข้าถึง → ตรวจสอบความปลอดภัย
+    3. Engineering Process Standard: วิเคราะห์ความต้องการ → ออกแบบระบบ → พัฒนาโปรแกรม → ทดสอบ → บำรุงรักษา
+    4. Testing Methodology Standard: กำหนดวิธีทดสอบ → เตรียมอุปกรณ์ → ทดสอบประสิทธิภาพ → วิเคราะห์ผล → รายงานผล
+
+# แหล่งอ้างอิง
+
+  - [CISSP Glossary]([Standards.png](https://www.isc2.org/certifications/cissp/cissp-student-glossary))
+
+  - [NIST Glossary]([Standards.png](https://csrc.nist.gov/glossary/term/standard))
