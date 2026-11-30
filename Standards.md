@@ -47,6 +47,6 @@
 
 # แหล่งอ้างอิง
 
-  - [CISSP Glossary]([Standards.png](https://www.isc2.org/certifications/cissp/cissp-student-glossary))
+  - [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 
-  - [NIST Glossary]([Standards.png](https://csrc.nist.gov/glossary/term/standard))
+  - [NIST Glossary](https://csrc.nist.gov/glossary/term/standard)
