@@ -1,3 +1,3 @@
 ### Integrity Checking in Linux
 
-!photo
+![photo](cmd.png)
